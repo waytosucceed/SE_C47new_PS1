@@ -1,0 +1,232 @@
+{
+  "heading": "3D Shapes (Reasoning)",
+  "topics": [
+    {
+      "heading": "3D Shapes (Reasoning)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Identify the correct net that represents this cube when unfolded.<br><img width='45%' src='./assests/images/question/1.png'>",
+          "options": [
+            { "image": "./assests/images/option/1.png" },
+            { "image": "./assests/images/option/2.png"  },
+            { "image": "./assests/images/option/3.png"  },
+            { "image": "./assests/images/option/4.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "Which 3D shape will be formed if this net is folded?<br><img width='55%' src='./assests/images/question/2.png'>",
+          "options": [
+            { "image": "./assests/images/option/5.png" },
+            { "image": "./assests/images/option/6.png"  },
+            { "image": "./assests/images/option/7.png"  },
+            { "image": "./assests/images/option/8.png"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 3,
+          "question": "If you fold the net along its edges, which 3D figure will it form?<br><img width='45%' src='./assests/images/question/3.png'>",
+          "options": [
+            { "image": "./assests/images/option/9.png" },
+            { "image": "./assests/images/option/10.png"  },
+            { "image": "./assests/images/option/11.png"  },
+            { "image": "./assests/images/option/12.png"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 4,
+          "question": "Identify the correct net that represents this cube when unfolded.<br><img width='45%' src='./assests/images/question/4.png'>",
+          "options": [
+            { "image": "./assests/images/option/13.png" },
+            { "image": "./assests/images/option/14.png"  },
+            { "image": "./assests/images/option/15.png"  },
+            { "image": "./assests/images/option/16.png"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "In which of these cubes will the flowers be adjacent to each other?<br><img width='40%' src='./assests/images/question/6.jpg'>",
+          "options": [
+            { "text": "1 only" },
+            { "text": "2 only"  },
+            { "text": "3 only"  },
+            { "text": "2 and 3 only"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 6,
+          "question": "In which of these cubes will the flowers be opposite to each other?<br><img width='40%' src='./assests/images/question/7.jpg'>",
+          "options": [
+            { "text": "1 only" },
+            { "text": "2 only"  },
+            { "text": "3 only"  },
+            { "text": "2 and 3"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 7,
+          "question": "Which of these cubes will have a vertex which joins a face with cloud and two faces with flowers?<br><img width='40%' src='./assests/images/question/8.jpg'>",
+          "options": [
+            { "text": "1 only" },
+            { "text": "2 only"  },
+            { "text": "3 only"  },
+            { "text": "1 and 3"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "What will the shape look like when viewed from above?<br><img width='35%' src='./assests/images/question/9.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/10.jpg" },
+            { "image": "./assests/images/option/11.jpg"  },
+            { "image": "./assests/images/option/12.jpg"  },
+            { "image": "./assests/images/option/13.jpg"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 9,
+          "question": "If you look at the 3D object from the indicated side, what shape will you see?<br><img width='35%' src='./assests/images/question/14.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/15.jpg" },
+            { "image": "./assests/images/option/16.jpg"  },
+            { "image": "./assests/images/option/17.jpg"  },
+            { "image": "./assests/images/option/18.jpg"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 10,
+          "question": "What will the shape look like when viewed from above?<br><img width='35%' src='./assests/images/question/19.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/20.jpg" },
+            { "image": "./assests/images/option/21.jpg"  },
+            { "image": "./assests/images/option/22.jpg"  },
+            { "image": "./assests/images/option/23.jpg"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": "<img width='35%' src='./assests/images/question/24.jpg'><br>Which of the following 3 figures is entirely made of the above given 2 figures without breaking them into pieces?<br><img width='35%' src='./assests/images/question/25.jpg'>",
+          "options": [
+            { "text": "1" },
+            { "text": "2"  },
+            { "text": "3"  },
+            { "text": "2 and 3"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 12,
+          "question": "If you look at the 3D object from the indicated side, what shape will you see?<br><img width='45%' src='./assests/images/question/26.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/27.jpg" },
+            { "image": "./assests/images/option/28.jpg"  },
+            { "image": "./assests/images/option/29.jpg"  },
+            { "image": "./assests/images/option/30.jpg"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 13,
+          "question": "What will the shape look like when viewed from above?<br><img width='45%' src='./assests/images/question/31.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/32.jpg" },
+            { "image": "./assests/images/option/33.jpg"  },
+            { "image": "./assests/images/option/34.jpg"  },
+            { "image": "./assests/images/option/35.jpg"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 14,
+          "question": "What will the shape look like when viewed from below?<br><img width='45%' src='./assests/images/question/36.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/37.jpg" },
+            { "image": "./assests/images/option/38.jpg"  },
+            { "image": "./assests/images/option/39.jpg"  },
+            { "image": "./assests/images/option/40.jpg"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 15,
+          "question": "If you look at the 3D object from the indicated side, what shape will you see?<br><img width='45%' src='./assests/images/question/41.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/42.jpg" },
+            { "image": "./assests/images/option/43.jpg"  },
+            { "image": "./assests/images/option/44.jpg"  },
+            { "image": "./assests/images/option/45.jpg"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 16,
+          "question": "What will the shape look like when viewed from above?<br><img width='55%' src='./assests/images/question/16.png'>",
+          "options": [
+            { "image": "./assests/images/option/61.png" },
+            { "image": "./assests/images/option/62.png"  },
+            { "image": "./assests/images/option/63.png"  },
+            { "image": "./assests/images/option/64.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 17,
+          "question": "If you look at the 3D object from the top, what shape will you see?<br><img width='55%' src='./assests/images/question/17.png'>",
+          "options": [
+            { "image": "./assests/images/option/65.png" },
+            { "image": "./assests/images/option/66.png"  },
+            { "image": "./assests/images/option/67.png"  },
+            { "image": "./assests/images/option/68.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 18,
+          "question": "What is the side view of the given 3D figure?<br><img width='55%' src='./assests/images/question/18.png'>",
+          "options": [
+            { "image": "./assests/images/option/69.png" },
+            { "image": "./assests/images/option/70.png"  },
+            { "image": "./assests/images/option/71.png"  },
+            { "image": "./assests/images/option/72.png"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 19,
+          "question": "Which of the following is not the same shape?<br><img width='45%' src='./assests/images/question/19.png'>",
+          "options": [
+            { "image": "./assests/images/option/73.png" },
+            { "image": "./assests/images/option/74.png"  },
+            { "image": "./assests/images/option/75.png"  },
+            { "image": "./assests/images/option/76.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 20,
+          "question": "Which of the following is a different shape?<br><img width='45%' src='./assests/images/question/20.png'>",
+          "options": [
+            { "image": "./assests/images/option/77.png" },
+            { "image": "./assests/images/option/78.png"  },
+            { "image": "./assests/images/option/79.png"  },
+            { "image": "./assests/images/option/80.png"  }
+          ],
+          "answer": 2
+        }
+      ]
+      
+      
+    }
+  ]
+}
